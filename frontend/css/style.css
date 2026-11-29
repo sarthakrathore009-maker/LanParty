@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b1120, #172554);
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.lobby-card {
+    background-color: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 460px;
+    padding: 26px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    letter-spacing: 1.5px;
+    color: #38bdf8;
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.online {
+    background-color: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+    border: 1px solid #22c55e;
+}
+
+.offline {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid #ef4444;
+}
+
+.join-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    padding: 11px 12px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: #38bdf8;
+}
+
+#playerName {
+    flex: 2;
+}
+
+#playerLevel {
+    flex: 1;
+}
+
+#joinBtn {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#joinBtn:hover {
+    background-color: #1d4ed8;
+}
+
+#joinBtn:disabled {
+    background-color: #334155;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.section-header h2 {
+    font-size: 1rem;
+    color: #cbd5e1;
+}
+
+.count-pill {
+    font-size: 0.8rem;
+    background-color: #1e293b;
+    color: #38bdf8;
+    padding: 4px 10px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+#playerList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.player-item {
+    background-color: #1e293b;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border-left: 4px solid #38bdf8;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+    padding: 18px 0;
+}

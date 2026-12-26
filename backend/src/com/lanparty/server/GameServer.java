@@ -16,7 +16,7 @@ public class GameServer extends WebSocketServer {
 
     @Override
     public void onStart() {
-        System.out.println("OK");
+        System.out.println("OK......");
 
     }
 
@@ -29,14 +29,17 @@ public class GameServer extends WebSocketServer {
 
     @Override
     public void onMessage(WebSocket conn, String message) {
-
-        PH.handler(conn, message);
+        
+        
+        PH.handlerOnOpen(conn, message);
+        
 
     }
 
     @Override
     public void onClose(WebSocket conn, int code, String reason, boolean remote) {
 
+        PH.handlerOnClose(conn);
     }
 
     @Override

@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: #e4e6eb;
+  color: #18181b;
+  margin: 0;
+}
